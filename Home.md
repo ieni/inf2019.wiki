@@ -4,17 +4,17 @@ Welcome to the slo-website wiki!
 
 ### GitHub
 
-Deze website gebruikt GitHub voor het bewaren van de bestanden, en GitHub Pages voor het publiceren.
-Een verandering in een pagina in dit GitHub-project resulteert na enige tijd (enkele seconden, meestal) in een verandering van de gepubliceerde website.
-Dit betekent dat je voorzichtig moet zijn met de "save" functie in de GitHub editor: 
-gebruik eerst de "preview" om het resultaat te beoordelen.
-
 Opmerkingen, vragen, suggesties, enz. bij de website kun je plaatsen via de "issues"-tab van het project.
 Hiervoor heb je een (gratis) GitHub-account nodig.
 
 Om de tekst van de website aan te kunnen passen, als lid van een ontwikkelteam, moet je als "collaborator" bij dit project aangemeld worden.
 Neem daarvoor contact op met ....
 Ook hiervoor heb je een GitHub-account nodig.
+
+Deze website gebruikt GitHub voor het bewaren van de bestanden, en GitHub Pages voor het publiceren.
+Een verandering in een pagina in dit GitHub-project resulteert na enige tijd (enkele seconden, meestal) in een verandering van de gepubliceerde website.
+Dit betekent dat je voorzichtig moet zijn met de "save" functie in de GitHub editor: 
+gebruik eerst de "preview" om het resultaat te beoordelen.
 
 ### Jekyll/Liquid/Markdown
 
