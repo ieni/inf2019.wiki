@@ -46,7 +46,7 @@ In de folder kun je bijvoorbeeld plaatsen:
 Een verwijzing naar het bestand `hoofdstuk1.pdf` in de thema-folder `computational-science` ziet er in Jekyll/Markdown als volgt uit:
 
 ``` 
-[tekst van de verwijzing]({{ site.baseurl }}/themas/computational-science/hoofdstuk1.pdf)
+[tekst...]({{ site.baseurl }}/themas/computational-science/hoofdstuk1.pdf)
 ```
 
 Merk op dat in dit geval de `_` van de `_themas`-folder verdwenen is.
